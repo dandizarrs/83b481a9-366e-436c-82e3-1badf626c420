@@ -1,0 +1,4 @@
+1754521386s 1 https://dandiarchive.s3.amazonaws.com/zarr/83b481a9-366e-436c-82e3-1badf626c420/general/optophysiology/ImagingPlane/Channel%200/emission_lambda/0?versionId=xTxLs2YuWhTyhUEO07Zmu0hejRLNgHMD
+1754521386s 1 https://api.dandiarchive.org/api/zarr/83b481a9-366e-436c-82e3-1badf626c420/files?prefix=general%2Foptophysiology%2FImagingPlane%2FChannel+0%2Femission_lambda%2F0&download=true
+1754521386s 1 https://dandiarchive.s3.amazonaws.com/zarr/83b481a9-366e-436c-82e3-1badf626c420/general/optophysiology/ImagingPlane/excitation_lambda/0?versionId=0q4ZyLv3SrWshQlf3JUfE1RqGkcOx1zB
+1754521386s 1 https://api.dandiarchive.org/api/zarr/83b481a9-366e-436c-82e3-1badf626c420/files?prefix=general%2Foptophysiology%2FImagingPlane%2Fexcitation_lambda%2F0&download=true
